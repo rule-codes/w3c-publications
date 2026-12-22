@@ -1,8 +1,30 @@
 # w3c
 
-Use this package when you write a Swift package for a W3C specification and need the shared `W3C` namespace to put it in. The `W3C` product declares one empty enum, `W3C`, and nothing else. Each specification's package extends it, as w3c-css and w3c-compositing do, so code from different W3C packages meets under one name.
+Use this package when you write a Swift package for a W3C specification and need the shared W3C namespace to put it in.
 
-## Laws
+Class: standard.
 
-- `W3C` is an enum with no cases and no members. It cannot be made into a value; it only names a place for other packages' types.
-- The package has no dependencies.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/w3c", branch: "main")`
+- `.product(name: "W3C", package: "w3c")`
+
+## Products
+
+- `W3C` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### W3C
+
+- `W3C` (enum)
