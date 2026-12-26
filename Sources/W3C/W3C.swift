@@ -1,1 +1,1 @@
-@frozen public enum W3C {}
+public enum W3C {}
