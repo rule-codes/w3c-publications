@@ -1,10 +1,12 @@
 # w3c
 
+Not affiliated with, endorsed by or certified by the W3C.
+
 Use this package when you write a Swift package for a W3C specification and need the shared W3C namespace to put it in.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
