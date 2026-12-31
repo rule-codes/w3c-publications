@@ -1,4 +1,4 @@
-# w3c
+# w3c-publications
 
 Not affiliated with, endorsed by or certified by the W3C.
 
@@ -8,10 +8,12 @@ Class: standard.
 
 Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
+Only this package's own tests cover it: no public test program and no public test data does.
+
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/w3c", branch: "main")`
-- `.product(name: "W3C", package: "w3c")`
+- `.package(url: "https://github.com/rule-codes/w3c-publications", branch: "main")`
+- `.product(name: "W3C", package: "w3c-publications")`
 
 ## Products
 
